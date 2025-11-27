@@ -1,0 +1,1 @@
+Este é um pequeno projeto em JavaScript que exibe uma mensagem de fortuna aleatória no console sempre que o código é executado. É inspirado em tradicionais “biscoitos da sorte”, fornecendo frases motivacionais, conselhos ou previsõe
